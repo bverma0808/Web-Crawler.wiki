@@ -5,5 +5,5 @@ Welcome to the Web-Crawler wiki!
 * Go into the src directory of the project
 * Run the command `java *.java` to compile the code
 
-#Command to run Crawler
+#Example Command to run Crawler
 `java CrawlEngine https://www.google.com`
